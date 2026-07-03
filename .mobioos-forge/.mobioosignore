@@ -1,0 +1,14 @@
+.git/
+.cursor/
+.github/
+.vscode/
+src/Web/Grand.SharedUIResources/wwwroot/
+src/Web/Grand.Web/wwwroot/
+src/Web/Grand.Web.Admin/wwwroot/
+src/Web/Grand.Web.Vendor/wwwroot/
+src/Aspire
+src/Build
+src/Tests/
+*.js
+*.json
+*.xml
